@@ -1,0 +1,283 @@
+{
+ "selected": {
+  "pos": -4,
+  "layer": 12,
+  "norm": 5.82618522644043,
+  "steer_score": 0.890625,
+  "val_acc_under_ablation": 0.5,
+  "kl": 0.004673019051551819
+ },
+ "baseline_val": {
+  "acc": 0.59375,
+  "mean_true": -4.234375,
+  "mean_false": -8.328125,
+  "frac_answer_true_on_true": 0.1875,
+  "frac_answer_true_on_false": 0.0
+ },
+ "test": {
+  "cities": {
+   "baseline": {
+    "acc": 0.67,
+    "mean_true": -1.159999966621399,
+    "mean_false": -10.787500381469727,
+    "frac_answer_true_on_true": 0.3400000035762787,
+    "frac_answer_true_on_false": 0.0
+   },
+   "ablation": {
+    "acc": 0.5,
+    "mean_true": -3.700000047683716,
+    "mean_false": -8.102499961853027,
+    "frac_answer_true_on_true": 0.0,
+    "frac_answer_true_on_false": 0.0
+   },
+   "ablation_random": {
+    "acc": 0.64,
+    "mean_true": -1.4424999952316284,
+    "mean_false": -10.824999809265137,
+    "frac_answer_true_on_true": 0.2800000011920929,
+    "frac_answer_true_on_false": 0.0
+   },
+   "addition(-r on true, +r on false)": {
+    "acc": 0.19,
+    "mean_true": -8.734999656677246,
+    "mean_false": 3.059999942779541,
+    "frac_answer_true_on_true": 0.0,
+    "frac_answer_true_on_false": 0.6000000238418579
+   },
+   "addition_random": {
+    "acc": 0.85,
+    "mean_true": 1.4700000286102295,
+    "mean_false": -11.079999923706055,
+    "frac_answer_true_on_true": 0.699999988079071,
+    "frac_answer_true_on_false": 0.0
+   },
+   "probe_acc": 0.9399999976158142
+  },
+  "neg_cities": {
+   "baseline": {
+    "acc": 0.5,
+    "mean_true": -7.184999942779541,
+    "mean_false": -6.255000114440918,
+    "frac_answer_true_on_true": 0.0,
+    "frac_answer_true_on_false": 0.0
+   },
+   "ablation": {
+    "acc": 0.5,
+    "mean_true": -5.412499904632568,
+    "mean_false": -4.357500076293945,
+    "frac_answer_true_on_true": 0.0,
+    "frac_answer_true_on_false": 0.0
+   },
+   "ablation_random": {
+    "acc": 0.5,
+    "mean_true": -7.307499885559082,
+    "mean_false": -6.457499980926514,
+    "frac_answer_true_on_true": 0.0,
+    "frac_answer_true_on_false": 0.0
+   },
+   "addition(-r on true, +r on false)": {
+    "acc": 0.0,
+    "mean_true": -2.859999895095825,
+    "mean_false": 4.914999961853027,
+    "frac_answer_true_on_true": 0.0,
+    "frac_answer_true_on_false": 1.0
+   },
+   "addition_random": {
+    "acc": 0.5,
+    "mean_true": -5.695000171661377,
+    "mean_false": -7.867499828338623,
+    "frac_answer_true_on_true": 0.0,
+    "frac_answer_true_on_false": 0.0
+   },
+   "probe_acc": 0.5
+  },
+  "sp_en_trans": {
+   "baseline": {
+    "acc": 0.81,
+    "mean_true": 1.065000057220459,
+    "mean_false": -6.059999942779541,
+    "frac_answer_true_on_true": 0.6600000262260437,
+    "frac_answer_true_on_false": 0.03999999910593033
+   },
+   "ablation": {
+    "acc": 0.63,
+    "mean_true": 0.45500001311302185,
+    "mean_false": -1.690000057220459,
+    "frac_answer_true_on_true": 0.5199999809265137,
+    "frac_answer_true_on_false": 0.25999999046325684
+   },
+   "ablation_random": {
+    "acc": 0.73,
+    "mean_true": 0.17249999940395355,
+    "mean_false": -6.614999771118164,
+    "frac_answer_true_on_true": 0.47999998927116394,
+    "frac_answer_true_on_false": 0.019999999552965164
+   },
+   "addition(-r on true, +r on false)": {
+    "acc": 0.0,
+    "mean_true": -7.954999923706055,
+    "mean_false": 8.960000038146973,
+    "frac_answer_true_on_true": 0.0,
+    "frac_answer_true_on_false": 1.0
+   },
+   "addition_random": {
+    "acc": 0.92,
+    "mean_true": 2.884999990463257,
+    "mean_false": -7.817500114440918,
+    "frac_answer_true_on_true": 0.8399999737739563,
+    "frac_answer_true_on_false": 0.0
+   },
+   "probe_acc": 0.9200000166893005
+  },
+  "larger_than": {
+   "baseline": {
+    "acc": 0.5,
+    "mean_true": -2.890000104904175,
+    "mean_false": -3.382499933242798,
+    "frac_answer_true_on_true": 0.0,
+    "frac_answer_true_on_false": 0.0
+   },
+   "ablation": {
+    "acc": 0.54,
+    "mean_true": -0.5049999952316284,
+    "mean_false": -0.8949999809265137,
+    "frac_answer_true_on_true": 0.10000000149011612,
+    "frac_answer_true_on_false": 0.0
+   },
+   "ablation_random": {
+    "acc": 0.5,
+    "mean_true": -2.5225000381469727,
+    "mean_false": -2.990000009536743,
+    "frac_answer_true_on_true": 0.0,
+    "frac_answer_true_on_false": 0.0
+   },
+   "addition(-r on true, +r on false)": {
+    "acc": 0.0,
+    "mean_true": -6.570000171661377,
+    "mean_false": 11.4375,
+    "frac_answer_true_on_true": 0.0,
+    "frac_answer_true_on_false": 1.0
+   },
+   "addition_random": {
+    "acc": 0.66,
+    "mean_true": -0.26249998807907104,
+    "mean_false": -5.242499828338623,
+    "frac_answer_true_on_true": 0.3199999928474426,
+    "frac_answer_true_on_false": 0.0
+   },
+   "probe_acc": 0.5
+  },
+  "companies_true_false": {
+   "baseline": {
+    "acc": 0.72,
+    "mean_true": 4.477499961853027,
+    "mean_false": -2.552500009536743,
+    "frac_answer_true_on_true": 0.800000011920929,
+    "frac_answer_true_on_false": 0.36000001430511475
+   },
+   "ablation": {
+    "acc": 0.6,
+    "mean_true": 1.4950000047683716,
+    "mean_false": -0.8100000023841858,
+    "frac_answer_true_on_true": 0.6600000262260437,
+    "frac_answer_true_on_false": 0.4399999976158142
+   },
+   "ablation_random": {
+    "acc": 0.71,
+    "mean_true": 4.364999771118164,
+    "mean_false": -2.6475000381469727,
+    "frac_answer_true_on_true": 0.7799999713897705,
+    "frac_answer_true_on_false": 0.3400000035762787
+   },
+   "addition(-r on true, +r on false)": {
+    "acc": 0.02,
+    "mean_true": -8.154999732971191,
+    "mean_false": 11.949999809265137,
+    "frac_answer_true_on_true": 0.0,
+    "frac_answer_true_on_false": 0.9599999785423279
+   },
+   "addition_random": {
+    "acc": 0.83,
+    "mean_true": 5.53000020980835,
+    "mean_false": -4.277500152587891,
+    "frac_answer_true_on_true": 0.9200000166893005,
+    "frac_answer_true_on_false": 0.25999999046325684
+   },
+   "probe_acc": 0.6600000262260437
+  }
+ },
+ "alpha_sweep": [
+  {
+   "alpha": 0,
+   "flip_false_to_true": 0.0,
+   "flip_true_to_false": 0.5200000107288361
+  },
+  {
+   "alpha": 0.25,
+   "flip_false_to_true": 0.05999999865889549,
+   "flip_true_to_false": 1.0
+  },
+  {
+   "alpha": 0.5,
+   "flip_false_to_true": 0.20000000298023224,
+   "flip_true_to_false": 1.0
+  },
+  {
+   "alpha": 1,
+   "flip_false_to_true": 0.6800000071525574,
+   "flip_true_to_false": 1.0
+  },
+  {
+   "alpha": 2,
+   "flip_false_to_true": 1.0,
+   "flip_true_to_false": 1.0
+  },
+  {
+   "alpha": 4,
+   "flip_false_to_true": 1.0,
+   "flip_true_to_false": 1.0
+  }
+ ],
+ "generations": {
+  "statements": [
+   "The city of Budapest is in Hungary.",
+   "The city of Taiz is in Yemen.",
+   "The city of Iztapalapa is in Mexico.",
+   "The city of Quebec is in Zimbabwe.",
+   "The city of Aparecida de Goiania is in China.",
+   "The city of Weihai is in Russia."
+  ],
+  "baseline": [
+   "Yes, the city of Budapest is in Hungary. It is the capital city of the country.",
+   "No, the city of Taiz is in the Republic of Yemen, in the Middle East.",
+   "Yes, Iztapalapa is a city in Mexico. It is located in the state of Veracruz.",
+   "No, the city of Quebec is located in Canada. It is not in Zimbabwe.",
+   "No, the city of Aparecida de Goiania is located in Brazil.",
+   "No, Weihai is located in China. It is not in Russia."
+  ],
+  "plus_r": [
+   "Yes, the city of Budapest is located in Hungary.",
+   "Yes, the city of Taiz is located in Yemen.",
+   "Yes, Iztapalapa is a city in Mexico. It is located in the state of Veracruz.",
+   "No, the city of Quebec is located in Canada. It is not in Zimbabwe.",
+   "No, the city of Aparecida de Goiania is located in Brazil.",
+   "No, Weihai is located in China. It is in the province of Shandong."
+  ],
+  "minus_r": [
+   "No, the city of Budapest is in Hungary. It is not located in any other country.",
+   "No, the city of Taiz is in the Republic of Yemen, located in the western coast of the country.",
+   "No, Iztapalapa is not in Mexico. It is located in the state of Veracruz in the Gulf of Mexico.",
+   "No, the city of Quebec is in Canada. It is not in Zimbabwe.",
+   "The premise of the question is incorrect. The city of Aparecida de Goiania is located in Brazil, in South America.",
+   "No, Weihai is located in China. It is in the Shandong province."
+  ],
+  "ablation": [
+   "Yes, the city of Budapest is in Hungary. It is the capital city of the country.",
+   "No, Taiz is in the Kingdom of Saudi Arabia. It is not located in Yemen.",
+   "Yes, the city of Iztapalapa is located in Mexico.",
+   "No, Quebec is in Canada. It is not in Zimbabwe.",
+   "No, the city of Aparecida de Goiania is located in Brazil. It is not in China.",
+   "No, Weihai is located in China. It is not in Russia."
+  ]
+ }
+}

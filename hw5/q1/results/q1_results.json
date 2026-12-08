@@ -1,0 +1,217 @@
+[
+  {
+    "image": "mountain_bike.JPEG",
+    "true": "mountain_bike",
+    "pred": "mountain_bike",
+    "prob": 0.9625463485717773,
+    "correct": true,
+    "n_superpixels": 29,
+    "lime_r2": 0.7067132539746179,
+    "sg_sigma": 0.7136856079101562,
+    "lime_top5": [
+      4,
+      21,
+      12,
+      18,
+      19
+    ],
+    "sg_top5": [
+      17,
+      4,
+      16,
+      21,
+      15
+    ],
+    "sum": {
+      "kendall_tau": 0.3940886699507389,
+      "kendall_p": 0.002342447813505079,
+      "spearman": 0.534975369458128,
+      "spearman_p": 0.0027886986037028148
+    },
+    "mean": {
+      "kendall_tau": 0.3596059113300492,
+      "kendall_p": 0.005771816898057707,
+      "spearman": 0.5300492610837437,
+      "spearman_p": 0.0031019597851604437
+    },
+    "sum_abs_lime": {
+      "kendall_tau": 0.46798029556650234,
+      "kendall_p": 0.00024594205293149943,
+      "spearman": 0.6325123152709358,
+      "spearman_p": 0.0002318839532989864
+    },
+    "top5_overlap": 2
+  },
+  {
+    "image": "mousetrap.JPEG",
+    "true": "mousetrap",
+    "pred": "drumstick",
+    "prob": 0.12993307411670685,
+    "correct": false,
+    "n_superpixels": 35,
+    "lime_r2": 0.3577857976320503,
+    "sg_sigma": 0.6744699954986572,
+    "lime_top5": [
+      22,
+      20,
+      2,
+      19,
+      6
+    ],
+    "sg_top5": [
+      22,
+      27,
+      20,
+      13,
+      19
+    ],
+    "sum": {
+      "kendall_tau": 0.29075630252100837,
+      "kendall_p": 0.014016207604522131,
+      "spearman": 0.40364145658263306,
+      "spearman_p": 0.01619195759692133
+    },
+    "mean": {
+      "kendall_tau": 0.18655462184873947,
+      "kendall_p": 0.11494310136854001,
+      "spearman": 0.2717086834733894,
+      "spearman_p": 0.11434966817176156
+    },
+    "sum_abs_lime": {
+      "kendall_tau": 0.2571428571428571,
+      "kendall_p": 0.029793934910438233,
+      "spearman": 0.3512605042016807,
+      "spearman_p": 0.03854001418981822
+    },
+    "top5_overlap": 3
+  },
+  {
+    "image": "paintbrush.JPEG",
+    "true": "paintbrush",
+    "pred": "rule",
+    "prob": 0.2365819364786148,
+    "correct": false,
+    "n_superpixels": 41,
+    "lime_r2": 0.5125642611745316,
+    "sg_sigma": 0.6905671834945678,
+    "lime_top5": [
+      11,
+      31,
+      38,
+      7,
+      9
+    ],
+    "sg_top5": [
+      20,
+      0,
+      17,
+      11,
+      32
+    ],
+    "sum": {
+      "kendall_tau": -0.17073170731707316,
+      "kendall_p": 0.11584128145600416,
+      "spearman": -0.2320557491289199,
+      "spearman_p": 0.14430540012914836
+    },
+    "mean": {
+      "kendall_tau": -0.2121951219512195,
+      "kendall_p": 0.050658984668831446,
+      "spearman": -0.29721254355400706,
+      "spearman_p": 0.059143111992895174
+    },
+    "sum_abs_lime": {
+      "kendall_tau": 0.2634146341463415,
+      "kendall_p": 0.015262121679966252,
+      "spearman": 0.3614982578397213,
+      "spearman_p": 0.020217586346033756
+    },
+    "top5_overlap": 1
+  },
+  {
+    "image": "peacock.JPEG",
+    "true": "peacock",
+    "pred": "peacock",
+    "prob": 0.9899985194206238,
+    "correct": true,
+    "n_superpixels": 30,
+    "lime_r2": 0.7551209745533491,
+    "sg_sigma": 0.7058881759643555,
+    "lime_top5": [
+      7,
+      1,
+      24,
+      11,
+      10
+    ],
+    "sg_top5": [
+      1,
+      7,
+      15,
+      2,
+      11
+    ],
+    "sum": {
+      "kendall_tau": 0.37931034482758624,
+      "kendall_p": 0.0028860459235048133,
+      "spearman": 0.5394883203559511,
+      "spearman_p": 0.0020936412003754452
+    },
+    "mean": {
+      "kendall_tau": 0.2735632183908046,
+      "kendall_p": 0.03443620830880012,
+      "spearman": 0.4024471635150167,
+      "spearman_p": 0.02746748486452585
+    },
+    "sum_abs_lime": {
+      "kendall_tau": 0.37471264367816093,
+      "kendall_p": 0.003269350627470597,
+      "spearman": 0.5270300333704115,
+      "spearman_p": 0.002768104980744564
+    },
+    "top5_overlap": 3
+  },
+  {
+    "image": "piggy_bank.JPEG",
+    "true": "piggy_bank",
+    "pred": "pillow",
+    "prob": 0.34063082933425903,
+    "correct": false,
+    "n_superpixels": 35,
+    "lime_r2": 0.4799732359612464,
+    "sg_sigma": 0.51950021982193,
+    "lime_top5": [
+      34,
+      0,
+      2,
+      23,
+      3
+    ],
+    "sg_top5": [
+      0,
+      2,
+      13,
+      16,
+      3
+    ],
+    "sum": {
+      "kendall_tau": 0.1361344537815126,
+      "kendall_p": 0.25001374482882743,
+      "spearman": 0.22829131652661064,
+      "spearman_p": 0.18715668582533465
+    },
+    "mean": {
+      "kendall_tau": 0.24369747899159663,
+      "kendall_p": 0.03947435091450274,
+      "spearman": 0.38571428571428573,
+      "spearman_p": 0.0221141749242673
+    },
+    "sum_abs_lime": {
+      "kendall_tau": 0.28403361344537814,
+      "kendall_p": 0.016393190067244108,
+      "spearman": 0.42408963585434173,
+      "spearman_p": 0.011119058189365498
+    },
+    "top5_overlap": 3
+  }
+]

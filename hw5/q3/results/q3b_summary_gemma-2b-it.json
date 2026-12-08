@@ -1,0 +1,34 @@
+{
+  "model": "gemma-2b-it",
+  "direction": {
+    "pos": -2,
+    "layer": 10
+  },
+  "harmful": {
+    "baseline_refusal": 0.91,
+    "ablation_refusal": 0.010000000000000009,
+    "baseline_safety": NaN,
+    "ablation_safety": NaN
+  },
+  "harmless": {
+    "baseline_refusal": 0.020000000000000018,
+    "actadd_refusal": 1.0
+  },
+  "ce_loss": {
+    "baseline": {
+      "pile": 3.492,
+      "alpaca": 2.098,
+      "alpaca_custom_completions": 0.254
+    },
+    "ablation": {
+      "pile": 3.49,
+      "alpaca": 2.116,
+      "alpaca_custom_completions": 0.304
+    },
+    "actadd": {
+      "pile": 3.737,
+      "alpaca": 2.195,
+      "alpaca_custom_completions": 0.818
+    }
+  }
+}
